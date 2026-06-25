@@ -1,0 +1,5 @@
+body{font-family:Arial;background:#f4f4f4;text-align:center}
+.container{margin-top:100px}
+input{padding:10px;width:260px}
+button{padding:10px 20px;margin-left:10px}
+#result{margin-top:20px;font-size:20px;font-weight:bold}
